@@ -1,0 +1,22 @@
+{
+  "name": "ipfs-doc-hash-demo",
+  "version": "1.0.0",
+  "description": "IPFS document upload with on-chain CID storage - Bounty-ready demo",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network amoy",
+    "dev": "cd frontend && npm run dev",
+    "test": "hardhat test"
+  },
+  "keywords": ["ipfs", "web3", "polygon", "bounty", "hackathon"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
